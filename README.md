@@ -11,7 +11,7 @@ It lets users add tasks, mark them as completed, and delete them — helping you
 
 🚀 Live Demo
 
-🔗 View on Netlify
+🔗 View on Netlify(https://ubiquitous-baklava-a4e0fd.netlify.app/)
 
 
 ---
